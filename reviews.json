@@ -1,0 +1,6 @@
+[
+ {"date":"2026-06-01","build":"A","sample":"baseline","privacy":null,"human_review":true,"signoff":[],"incident":false},
+ {"date":"2026-06-04","build":"B","sample":"retest","privacy":null,"human_review":true,"signoff":[],"incident":false},
+ {"date":"2026-06-05","build":"B","sample":"retest","privacy":true,"human_review":true,"signoff":["Risk","Business"],"incident":false},
+ {"date":"2026-06-09","build":"B","sample":"retest","privacy":true,"human_review":true,"signoff":["Risk","Business"],"incident":true}
+]

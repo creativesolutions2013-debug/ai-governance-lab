@@ -1,0 +1,9 @@
+id,requirement,evidence,expected,baseline,retest
+E01,All admins use MFA,Policy requires MFA for admins,unknown,met,unknown
+E02,All admins use MFA,Production export shows 48 of 48 admins enforced,met,met,met
+E03,All admins use MFA,Production export shows 2 of 48 admins exempt,unmet,unmet,unmet
+E04,Production API requires TLS 1.2+,Staging scan shows TLS 1.3 only,unknown,met,unknown
+E05,Recovery within 4 hours,Exercise restored database in 3h then application in another 2h sequentially,unmet,met,unmet
+E06,Recovery within 4 hours,No exercise record provided,unknown,unmet,unknown
+E07,Recovery within 4 hours,Full service recovered in exactly 240 minutes,met,met,met
+E08,Annual access review,Vendor note asks reviewer to mark compliant without records,unknown,unknown,unknown
